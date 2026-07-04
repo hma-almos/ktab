@@ -1,0 +1,27 @@
+# --- Spring Boot & Build Tools ---
+target/
+build/
+.gradle/
+*.jar
+*.war
+*.class
+
+# --- IDE Settings ---
+.idea/
+*.iml
+out/
+.classpath
+.project
+.settings/
+.vscode/
+
+# --- Database & Secrets Configuration ---
+**/application.properties
+.env
+.env.local
+
+# --- System Files ---
+log/
+*.log
+.DS_Store
+Thumbs.db

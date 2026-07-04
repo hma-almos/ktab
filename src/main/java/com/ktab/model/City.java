@@ -1,0 +1,26 @@
+package com.ktab.model;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
+
+@Entity
+@Table(name = "city")
+public class City extends AbstractModel{
+	private String cityName;
+
+	public City() {}
+	public City(Long id, String cityName) {
+		super(id);
+		this.cityName = cityName;
+	}
+
+	public String getCityName() {
+		return cityName;
+	}
+
+	public void setCityName(String cityName) {
+		this.cityName = cityName;
+	}
+
+	
+}
